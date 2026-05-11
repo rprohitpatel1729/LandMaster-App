@@ -79,7 +79,7 @@
 <ol>
   <li>
     Clone this repository:
-    <pre><code class="language-bash">git clone https://github.com/Kanha412/LandMaster.git</code></pre>
+    <pre><code class="language-bash">git clone https://github.com/rprohitpatel1729/LandMaster-App.git</code></pre>
   </li>
   <li>
     Navigate to the frontend and install dependencies:
