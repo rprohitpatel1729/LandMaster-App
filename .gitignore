@@ -1,0 +1,49 @@
+# Generated .gitignore for .NET + Angular project
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+LandMaster/bin/
+LandMaster/obj/
+
+# Logs
+*.log
+logs/
+
+# NuGet
+*.nupkg
+
+# Publish
+*.Publish.xml
+
+# Rider
+.idea/
+
+# Node
+node_modules/
+Frontend/node_modules/
+
+# Angular build
+dist/
+Frontend/dist/
+.angular/
+
+# Environment
+.env
+.env.local
+
+# OS files
+Thumbs.db
+.DS_Store
